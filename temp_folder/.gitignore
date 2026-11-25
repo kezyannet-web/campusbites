@@ -1,0 +1,8 @@
+#Ignore all .log files
+*.log
+
+# Ignore this folder
+/temp_folder/
+
+# Ignore this file
+my_credentials.txt
