@@ -1,8 +1,3 @@
-# Ignore log files
 *.log
-
-# Ignore the temp folder
-/temp_folder/
-
-# Ignore secret credentials
+temp_folder/
 my_credentials.txt
